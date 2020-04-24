@@ -1,0 +1,7 @@
+* [Home](https://github.com/Manyunka/StudentRequests/wiki)
+* [Функциональные возможности](https://github.com/Manyunka/StudentRequests/wiki/Функциональные-возможности)
+* [Модель предметной области](https://github.com/Manyunka/StudentRequests/wiki/Модель-предметной-области)
+* [Варианты использования](https://github.com/Manyunka/StudentRequests/wiki/Варианты-использования)
+* [Сценарии вариантов использования](https://github.com/Manyunka/StudentRequests/wiki/Сценарии-вариантов-использования)
+   * [Функционал менеджера](https://github.com/Manyunka/StudentRequests/wiki/Функционал-менеджера)
+   * [Функционал студента](https://github.com/Manyunka/StudentRequests/wiki/Функционал-студента)
